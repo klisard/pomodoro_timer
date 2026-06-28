@@ -1,0 +1,497 @@
+{
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\android\\app\\build.gradle.kts": {
+    "mtime": 1780160843.3969853,
+    "ast_hash": "f057fbfee94aa20419f06382d8847760",
+    "semantic_hash": "f057fbfee94aa20419f06382d8847760"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\android\\app\\src\\main\\java\\io\\flutter\\plugins\\GeneratedPluginRegistrant.java": {
+    "mtime": 1780160065.1958888,
+    "ast_hash": "3ba39db259d003dc29c8a8f3ed6232de",
+    "semantic_hash": "3ba39db259d003dc29c8a8f3ed6232de"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\android\\app\\src\\main\\kotlin\\com\\example\\pomodoro_timer\\MainActivity.kt": {
+    "mtime": 1780166345.4092467,
+    "ast_hash": "a2c3ad1cf95f6b29d7dc08c622c56bae",
+    "semantic_hash": "a2c3ad1cf95f6b29d7dc08c622c56bae"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\android\\app\\src\\main\\kotlin\\com\\example\\pomodoro_timer\\NowBarManager.kt": {
+    "mtime": 1780173654.699855,
+    "ast_hash": "5100b44a9fd1f7153db246e2fd75e6b8",
+    "semantic_hash": "5100b44a9fd1f7153db246e2fd75e6b8"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\android\\app\\src\\main\\kotlin\\com\\example\\pomodoro_timer\\TimerDisplayService.kt": {
+    "mtime": 1780173663.8579402,
+    "ast_hash": "0da6313bc9a2013c9dca5135f17fa1dd",
+    "semantic_hash": "0da6313bc9a2013c9dca5135f17fa1dd"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\android\\build.gradle.kts": {
+    "mtime": 1780148224.5359776,
+    "ast_hash": "803fe22651fbe96ed401eb0b66a492d1",
+    "semantic_hash": "803fe22651fbe96ed401eb0b66a492d1"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\android\\gradlew": {
+    "mtime": 1780148225.9729538,
+    "ast_hash": "7f1cd7eb3f75a1dc85cd37753972a6e2",
+    "semantic_hash": "7f1cd7eb3f75a1dc85cd37753972a6e2"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\android\\settings.gradle.kts": {
+    "mtime": 1780148224.715404,
+    "ast_hash": "f276a44edd917afd836899357fdae60e",
+    "semantic_hash": "f276a44edd917afd836899357fdae60e"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\RunnerTests\\RunnerTests.swift": {
+    "mtime": 1780148225.1877768,
+    "ast_hash": "24e5d095048eb86c30423f4e04b6e57b",
+    "semantic_hash": "24e5d095048eb86c30423f4e04b6e57b"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\AppDelegate.swift": {
+    "mtime": 1773090026.2467816,
+    "ast_hash": "9e1de9c329a3fe4931876063de95132b",
+    "semantic_hash": "9e1de9c329a3fe4931876063de95132b"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Contents.json": {
+    "mtime": 1764868041.9184587,
+    "ast_hash": "31a08e429403e265cabfb31b3d65f049",
+    "semantic_hash": "31a08e429403e265cabfb31b3d65f049"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\LaunchImage.imageset\\Contents.json": {
+    "mtime": 1764868041.9184587,
+    "ast_hash": "b9e927ac17345f2d5f052fe68a3487f9",
+    "semantic_hash": "b9e927ac17345f2d5f052fe68a3487f9"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\GeneratedPluginRegistrant.h": {
+    "mtime": 1780148231.8451064,
+    "ast_hash": "decb9041b5e91a07e66f4664e5dac408",
+    "semantic_hash": "decb9041b5e91a07e66f4664e5dac408"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\GeneratedPluginRegistrant.m": {
+    "mtime": 1780160065.20689,
+    "ast_hash": "626e8e3e5b067fdb6afeeacb051ef5db",
+    "semantic_hash": "626e8e3e5b067fdb6afeeacb051ef5db"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Runner-Bridging-Header.h": {
+    "mtime": 1764868041.9184587,
+    "ast_hash": "7ad7b5cea096132de13ba526b2b9efbe",
+    "semantic_hash": "7ad7b5cea096132de13ba526b2b9efbe"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\SceneDelegate.swift": {
+    "mtime": 1773090026.2487578,
+    "ast_hash": "0c3e86af131f6a9e547c80b5ed058914",
+    "semantic_hash": "0c3e86af131f6a9e547c80b5ed058914"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\lib\\constants.dart": {
+    "mtime": 1780164790.5951478,
+    "ast_hash": "f95f573e254956189195ed194f15db77",
+    "semantic_hash": "f95f573e254956189195ed194f15db77"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\lib\\main.dart": {
+    "mtime": 1780160308.7679448,
+    "ast_hash": "b4fafdf4be89cb47437c0f5da875ed4f",
+    "semantic_hash": "b4fafdf4be89cb47437c0f5da875ed4f"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\lib\\models\\app_settings.dart": {
+    "mtime": 1780159709.2463763,
+    "ast_hash": "dda86de77dc01ebb4f96ed0e8ffc9564",
+    "semantic_hash": "dda86de77dc01ebb4f96ed0e8ffc9564"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\lib\\models\\session_record.dart": {
+    "mtime": 1780159716.0942075,
+    "ast_hash": "a2a2864a71ad5df0476b4f7751ef589e",
+    "semantic_hash": "a2a2864a71ad5df0476b4f7751ef589e"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\lib\\providers\\history_provider.dart": {
+    "mtime": 1780159836.125312,
+    "ast_hash": "4e27f92086815392cfab20ad0f9b044c",
+    "semantic_hash": "4e27f92086815392cfab20ad0f9b044c"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\lib\\providers\\settings_provider.dart": {
+    "mtime": 1780159821.1488543,
+    "ast_hash": "4b4487d9db0e811b775f1dcfdffb5ca2",
+    "semantic_hash": "4b4487d9db0e811b775f1dcfdffb5ca2"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\lib\\providers\\timer_provider.dart": {
+    "mtime": 1780164844.6543043,
+    "ast_hash": "28724c15580249a57fd4585b13a00173",
+    "semantic_hash": "28724c15580249a57fd4585b13a00173"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\lib\\screens\\history_screen.dart": {
+    "mtime": 1780159993.0537858,
+    "ast_hash": "11ede851930d6ce3fcc6b3e9877aae40",
+    "semantic_hash": "11ede851930d6ce3fcc6b3e9877aae40"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\lib\\screens\\home_screen.dart": {
+    "mtime": 1780159907.6706374,
+    "ast_hash": "60b5c47c09712043fd98ede50af9b450",
+    "semantic_hash": "60b5c47c09712043fd98ede50af9b450"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\lib\\screens\\settings_screen.dart": {
+    "mtime": 1780165423.2271998,
+    "ast_hash": "9021d80b306901b85366ecd35df31f41",
+    "semantic_hash": "9021d80b306901b85366ecd35df31f41"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\lib\\services\\audio_service.dart": {
+    "mtime": 1780159758.5146897,
+    "ast_hash": "f757af9cd5b0a94b9c497e1d1185435b",
+    "semantic_hash": "f757af9cd5b0a94b9c497e1d1185435b"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\lib\\services\\background_timer_service.dart": {
+    "mtime": 1780172239.5415845,
+    "ast_hash": "cb5e2b0909de81daf6967534afd06d9e",
+    "semantic_hash": "cb5e2b0909de81daf6967534afd06d9e"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\lib\\services\\notification_service.dart": {
+    "mtime": 1780164811.8133292,
+    "ast_hash": "6f761854ed5a92405b717637ee38252f",
+    "semantic_hash": "6f761854ed5a92405b717637ee38252f"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\lib\\services\\now_bar_service.dart": {
+    "mtime": 1780164822.2703743,
+    "ast_hash": "3555d754b2028dafbe59307de890ba3a",
+    "semantic_hash": "3555d754b2028dafbe59307de890ba3a"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\lib\\services\\storage_service.dart": {
+    "mtime": 1780164798.6163964,
+    "ast_hash": "6b284192396cfda2d1445c2f67fe407a",
+    "semantic_hash": "6b284192396cfda2d1445c2f67fe407a"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\linux\\flutter\\generated_plugin_registrant.cc": {
+    "mtime": 1780158295.1751156,
+    "ast_hash": "7506739e15f9fd0c6de2db3633ddc90c",
+    "semantic_hash": "7506739e15f9fd0c6de2db3633ddc90c"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\linux\\flutter\\generated_plugin_registrant.h": {
+    "mtime": 1780148231.8261507,
+    "ast_hash": "d295462c9da9f7fef22dc86c34492318",
+    "semantic_hash": "d295462c9da9f7fef22dc86c34492318"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\linux\\runner\\main.cc": {
+    "mtime": 1764868041.9184587,
+    "ast_hash": "539395bcd63dba20afed0838d136189f",
+    "semantic_hash": "539395bcd63dba20afed0838d136189f"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\linux\\runner\\my_application.cc": {
+    "mtime": 1780148225.2731442,
+    "ast_hash": "aec7377ba3fbb09414fae76d7e29cd1c",
+    "semantic_hash": "aec7377ba3fbb09414fae76d7e29cd1c"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\linux\\runner\\my_application.h": {
+    "mtime": 1764868041.9184587,
+    "ast_hash": "ffa1a7c0a2ad45a2c14a921596516ff8",
+    "semantic_hash": "ffa1a7c0a2ad45a2c14a921596516ff8"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\macos\\Flutter\\GeneratedPluginRegistrant.swift": {
+    "mtime": 1780160065.208942,
+    "ast_hash": "0b90de44cbe372a34a3e328c6f4f350f",
+    "semantic_hash": "0b90de44cbe372a34a3e328c6f4f350f"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\macos\\RunnerTests\\RunnerTests.swift": {
+    "mtime": 1780148225.6781695,
+    "ast_hash": "8059f5d27a19c556eeafb49b3f9b7bdd",
+    "semantic_hash": "8059f5d27a19c556eeafb49b3f9b7bdd"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\macos\\Runner\\AppDelegate.swift": {
+    "mtime": 1764868041.9345758,
+    "ast_hash": "4b52e0b89ebfef9baf45b04548c463d6",
+    "semantic_hash": "4b52e0b89ebfef9baf45b04548c463d6"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Contents.json": {
+    "mtime": 1764868041.9345758,
+    "ast_hash": "1d48e925145d4b573a3b5d7960a1c585",
+    "semantic_hash": "1d48e925145d4b573a3b5d7960a1c585"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\macos\\Runner\\MainFlutterWindow.swift": {
+    "mtime": 1764868041.9345758,
+    "ast_hash": "93c22dae2d93f3dc1402e121901f582b",
+    "semantic_hash": "93c22dae2d93f3dc1402e121901f582b"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\test\\widget_test.dart": {
+    "mtime": 1780160047.0152812,
+    "ast_hash": "fc4edb4dc9df05825c5375e7dcab7582",
+    "semantic_hash": "fc4edb4dc9df05825c5375e7dcab7582"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\web\\manifest.json": {
+    "mtime": 1780148225.7756464,
+    "ast_hash": "9ca314fcdf91d1406793ed1e3d6fbc79",
+    "semantic_hash": "9ca314fcdf91d1406793ed1e3d6fbc79"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\windows\\flutter\\generated_plugin_registrant.cc": {
+    "mtime": 1780158295.1831095,
+    "ast_hash": "aea8053902126fa024f86ccf8de879d3",
+    "semantic_hash": "aea8053902126fa024f86ccf8de879d3"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\windows\\flutter\\generated_plugin_registrant.h": {
+    "mtime": 1780148231.836109,
+    "ast_hash": "0ea33875f9f8e118f9c2ded03e2e2835",
+    "semantic_hash": "0ea33875f9f8e118f9c2ded03e2e2835"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\windows\\runner\\flutter_window.cpp": {
+    "mtime": 1764868041.9345758,
+    "ast_hash": "2f463f9b7da67a2d692a012f9ea85e0c",
+    "semantic_hash": "2f463f9b7da67a2d692a012f9ea85e0c"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\windows\\runner\\flutter_window.h": {
+    "mtime": 1764868041.9345758,
+    "ast_hash": "7defcc89d4a26d56e801241d624d48fb",
+    "semantic_hash": "7defcc89d4a26d56e801241d624d48fb"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\windows\\runner\\main.cpp": {
+    "mtime": 1780148225.8578086,
+    "ast_hash": "5dabe9e0e0c1d538cfe28a320af2e6d3",
+    "semantic_hash": "5dabe9e0e0c1d538cfe28a320af2e6d3"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\windows\\runner\\resource.h": {
+    "mtime": 1764868041.9345758,
+    "ast_hash": "1ade5dd15e613479a15e8832ed276f2b",
+    "semantic_hash": "1ade5dd15e613479a15e8832ed276f2b"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\windows\\runner\\utils.cpp": {
+    "mtime": 1764868041.9345758,
+    "ast_hash": "432461b09d862a2f8dadf380ff0e34e5",
+    "semantic_hash": "432461b09d862a2f8dadf380ff0e34e5"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\windows\\runner\\utils.h": {
+    "mtime": 1764868041.9345758,
+    "ast_hash": "fd81e143f5614eb6fd75efe539002853",
+    "semantic_hash": "fd81e143f5614eb6fd75efe539002853"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\windows\\runner\\win32_window.cpp": {
+    "mtime": 1764868041.9345758,
+    "ast_hash": "571eb8234dbc2661be03aa5f2a4d2fca",
+    "semantic_hash": "571eb8234dbc2661be03aa5f2a4d2fca"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\windows\\runner\\win32_window.h": {
+    "mtime": 1764868041.9345758,
+    "ast_hash": "7569387d58711ab975940f4df3b4bcda",
+    "semantic_hash": "7569387d58711ab975940f4df3b4bcda"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\README.md": {
+    "mtime": 1780148225.7046797,
+    "ast_hash": "4addb5f11b2c06080c133645f0e1bfa7",
+    "semantic_hash": "4addb5f11b2c06080c133645f0e1bfa7"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\analysis_options.yaml": {
+    "mtime": 1780148224.4890897,
+    "ast_hash": "9e65f4b9beebb674c0dc252f70a5c177",
+    "semantic_hash": "9e65f4b9beebb674c0dc252f70a5c177"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\LaunchImage.imageset\\README.md": {
+    "mtime": 1764868041.9184587,
+    "ast_hash": "f7ee1b402881509d197f34963e569927",
+    "semantic_hash": "f7ee1b402881509d197f34963e569927"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\linux\\CMakeLists.txt": {
+    "mtime": 1780148225.22822,
+    "ast_hash": "c2a55a4e2d42328529ec8557cd41e910",
+    "semantic_hash": "c2a55a4e2d42328529ec8557cd41e910"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\linux\\flutter\\CMakeLists.txt": {
+    "mtime": 1764868041.9184587,
+    "ast_hash": "2195470ce31675d31db5a37590d011f6",
+    "semantic_hash": "2195470ce31675d31db5a37590d011f6"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\linux\\runner\\CMakeLists.txt": {
+    "mtime": 1764868041.9184587,
+    "ast_hash": "30cc1614b16214b66c014af09ba699eb",
+    "semantic_hash": "30cc1614b16214b66c014af09ba699eb"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\pubspec.yaml": {
+    "mtime": 1780172016.1861792,
+    "ast_hash": "25a9b835cb2f47fad6aaa1e03ec6fd26",
+    "semantic_hash": "25a9b835cb2f47fad6aaa1e03ec6fd26"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\web\\index.html": {
+    "mtime": 1780148225.7669928,
+    "ast_hash": "9eac9377f5dda64c344a1d7848952756",
+    "semantic_hash": "9eac9377f5dda64c344a1d7848952756"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\windows\\CMakeLists.txt": {
+    "mtime": 1780148225.8131196,
+    "ast_hash": "813a81092d569a09a797ac2b895d5d85",
+    "semantic_hash": "813a81092d569a09a797ac2b895d5d85"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\windows\\flutter\\CMakeLists.txt": {
+    "mtime": 1764868041.9345758,
+    "ast_hash": "bbf66fed5180bd9ae8198b8d7c4a0001",
+    "semantic_hash": "bbf66fed5180bd9ae8198b8d7c4a0001"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\windows\\runner\\CMakeLists.txt": {
+    "mtime": 1764868041.9345758,
+    "ast_hash": "028602ab9754bffe716659ada7590d29",
+    "semantic_hash": "028602ab9754bffe716659ada7590d29"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\android\\app\\src\\main\\res\\mipmap-hdpi\\ic_launcher.png": {
+    "mtime": 1764868041.9018424,
+    "ast_hash": "13e9c72ec37fac220397aa819fa1ef2d",
+    "semantic_hash": "13e9c72ec37fac220397aa819fa1ef2d"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\android\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher.png": {
+    "mtime": 1764868041.9018424,
+    "ast_hash": "6270344430679711b81476e29878caa7",
+    "semantic_hash": "6270344430679711b81476e29878caa7"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\android\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher.png": {
+    "mtime": 1764868041.9070826,
+    "ast_hash": "a0a8db5985280b3679d99a820ae2db79",
+    "semantic_hash": "a0a8db5985280b3679d99a820ae2db79"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\android\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher.png": {
+    "mtime": 1764868041.907711,
+    "ast_hash": "afe1b655b9f32da22f9a4301bb8e6ba8",
+    "semantic_hash": "afe1b655b9f32da22f9a4301bb8e6ba8"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\android\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher.png": {
+    "mtime": 1764868041.907797,
+    "ast_hash": "57838d52c318faff743130c3fcfae0c6",
+    "semantic_hash": "57838d52c318faff743130c3fcfae0c6"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-1024x1024@1x.png": {
+    "mtime": 1765327263.7451303,
+    "ast_hash": "c785f8932297af4acd5f5ccb7630f01c",
+    "semantic_hash": "c785f8932297af4acd5f5ccb7630f01c"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-20x20@1x.png": {
+    "mtime": 1765327263.7471297,
+    "ast_hash": "a2f8558fb1d42514111fbbb19fb67314",
+    "semantic_hash": "a2f8558fb1d42514111fbbb19fb67314"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-20x20@2x.png": {
+    "mtime": 1765327263.743133,
+    "ast_hash": "2247a840b6ee72b8a069208af170e5b1",
+    "semantic_hash": "2247a840b6ee72b8a069208af170e5b1"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-20x20@3x.png": {
+    "mtime": 1765327263.749128,
+    "ast_hash": "1b3b1538136316263c7092951e923e9d",
+    "semantic_hash": "1b3b1538136316263c7092951e923e9d"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-29x29@1x.png": {
+    "mtime": 1765327263.7511296,
+    "ast_hash": "be8887071dd7ec39cb754d236aa9584f",
+    "semantic_hash": "be8887071dd7ec39cb754d236aa9584f"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-29x29@2x.png": {
+    "mtime": 1765327263.7391284,
+    "ast_hash": "043119ef4faa026ff82bd03f241e5338",
+    "semantic_hash": "043119ef4faa026ff82bd03f241e5338"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-29x29@3x.png": {
+    "mtime": 1765327263.74813,
+    "ast_hash": "2b1452c4c1bda6177b4fbbb832df217f",
+    "semantic_hash": "2b1452c4c1bda6177b4fbbb832df217f"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-40x40@1x.png": {
+    "mtime": 1765327263.74013,
+    "ast_hash": "2247a840b6ee72b8a069208af170e5b1",
+    "semantic_hash": "2247a840b6ee72b8a069208af170e5b1"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-40x40@2x.png": {
+    "mtime": 1765327263.7511296,
+    "ast_hash": "8245359312aea1b0d2412f79a07b0ca5",
+    "semantic_hash": "8245359312aea1b0d2412f79a07b0ca5"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-40x40@3x.png": {
+    "mtime": 1765327263.741129,
+    "ast_hash": "5b3c0902200ce596e9848f22e1f0fe0e",
+    "semantic_hash": "5b3c0902200ce596e9848f22e1f0fe0e"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-60x60@2x.png": {
+    "mtime": 1765327263.7441306,
+    "ast_hash": "5b3c0902200ce596e9848f22e1f0fe0e",
+    "semantic_hash": "5b3c0902200ce596e9848f22e1f0fe0e"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-60x60@3x.png": {
+    "mtime": 1765327263.7381294,
+    "ast_hash": "e419d22a37bc40ba185aca1acb6d4ac6",
+    "semantic_hash": "e419d22a37bc40ba185aca1acb6d4ac6"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-76x76@1x.png": {
+    "mtime": 1765327263.7421315,
+    "ast_hash": "36c0d7a7132bdde18898ffdfcfcdc4d2",
+    "semantic_hash": "36c0d7a7132bdde18898ffdfcfcdc4d2"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-76x76@2x.png": {
+    "mtime": 1765327263.7526386,
+    "ast_hash": "643842917530acf4c5159ae851b0baf2",
+    "semantic_hash": "643842917530acf4c5159ae851b0baf2"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-83.5x83.5@2x.png": {
+    "mtime": 1765327263.75013,
+    "ast_hash": "665cb5e3c5729da6d639d26eff47a503",
+    "semantic_hash": "665cb5e3c5729da6d639d26eff47a503"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\LaunchImage.imageset\\LaunchImage.png": {
+    "mtime": 1765327263.7371202,
+    "ast_hash": "978c1bee49d7ad5fc1a4d81099b13e18",
+    "semantic_hash": "978c1bee49d7ad5fc1a4d81099b13e18"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\LaunchImage.imageset\\LaunchImage@2x.png": {
+    "mtime": 1765327263.7346027,
+    "ast_hash": "978c1bee49d7ad5fc1a4d81099b13e18",
+    "semantic_hash": "978c1bee49d7ad5fc1a4d81099b13e18"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\ios\\Runner\\Assets.xcassets\\LaunchImage.imageset\\LaunchImage@3x.png": {
+    "mtime": 1765327263.7346027,
+    "ast_hash": "978c1bee49d7ad5fc1a4d81099b13e18",
+    "semantic_hash": "978c1bee49d7ad5fc1a4d81099b13e18"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_1024.png": {
+    "mtime": 1765327263.7296038,
+    "ast_hash": "c9becc9105f8cabce934d20c7bfb6aac",
+    "semantic_hash": "c9becc9105f8cabce934d20c7bfb6aac"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_128.png": {
+    "mtime": 1765327263.721603,
+    "ast_hash": "3ded30823804caaa5ccc944067c54a36",
+    "semantic_hash": "3ded30823804caaa5ccc944067c54a36"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_16.png": {
+    "mtime": 1765327263.7256036,
+    "ast_hash": "8bf511604bc6ed0a6aeb380c5113fdcf",
+    "semantic_hash": "8bf511604bc6ed0a6aeb380c5113fdcf"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_256.png": {
+    "mtime": 1765327263.7316043,
+    "ast_hash": "dfe2c93d1536ae02f085cc63faa3430e",
+    "semantic_hash": "dfe2c93d1536ae02f085cc63faa3430e"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_32.png": {
+    "mtime": 1765327263.7266035,
+    "ast_hash": "8e0ae58e362a6636bdfccbc04da2c58c",
+    "semantic_hash": "8e0ae58e362a6636bdfccbc04da2c58c"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_512.png": {
+    "mtime": 1765327263.7246041,
+    "ast_hash": "0ad44039155424738917502c69667699",
+    "semantic_hash": "0ad44039155424738917502c69667699"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_64.png": {
+    "mtime": 1765327263.7205946,
+    "ast_hash": "04e7b6ef05346c70b663ca1d97de3ad5",
+    "semantic_hash": "04e7b6ef05346c70b663ca1d97de3ad5"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\web\\favicon.png": {
+    "mtime": 1764868041.9345758,
+    "ast_hash": "5dcef449791fa27946b3d35ad8803796",
+    "semantic_hash": "5dcef449791fa27946b3d35ad8803796"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\web\\icons\\Icon-192.png": {
+    "mtime": 1764868041.9345758,
+    "ast_hash": "ac9a721a12bbc803b44f645561ecb1e1",
+    "semantic_hash": "ac9a721a12bbc803b44f645561ecb1e1"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\web\\icons\\Icon-512.png": {
+    "mtime": 1764868041.9345758,
+    "ast_hash": "96e752610906ba2a93c65f8abe1645f1",
+    "semantic_hash": "96e752610906ba2a93c65f8abe1645f1"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\web\\icons\\Icon-maskable-192.png": {
+    "mtime": 1765327263.8255472,
+    "ast_hash": "c457ef57daa1d16f64b27b786ec2ea3c",
+    "semantic_hash": "c457ef57daa1d16f64b27b786ec2ea3c"
+  },
+  "C:\\Users\\User\\Downloads\\testclaude\\pomodoro_timer\\web\\icons\\Icon-maskable-512.png": {
+    "mtime": 1765327263.8245456,
+    "ast_hash": "301a7604d45b3e739efc881eb04896ea",
+    "semantic_hash": "301a7604d45b3e739efc881eb04896ea"
+  }
+}
